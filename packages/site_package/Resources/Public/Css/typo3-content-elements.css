@@ -37,7 +37,6 @@
         h2 {
             line-height: 0.8;
             font-family: var(--ff-italic);
-            font-size: clamp(2rem, 12vw, 12rem);
             font-weight: 400;
 
             @media (width <= 640px) {
@@ -47,6 +46,7 @@
 
         h1 {
             margin-bottom: 0;
+            font-size: clamp(3rem, 12vw, 12rem);
 
             &:not(:has(~ h2)) {
                 margin-bottom: var(--spacing-sm);
@@ -55,6 +55,7 @@
 
         h2 {
             margin-bottom: var(--spacing-sm);
+            font-size: clamp(1.5rem, 9vw, 10rem);
 
             @media (width <= 640px) {
                 letter-spacing: unset;
